@@ -1,0 +1,16 @@
+# Ignore everything by default
+*
+
+# Keep these tracked
+!.gitignore
+!copilot-instructions.md
+
+# Keep the instructions folder and its contents
+!instructions/
+!instructions/**
+
+# Keep the skills and agents folders and their contents
+!skills/
+!skills/**
+!agents/
+!agents/**
