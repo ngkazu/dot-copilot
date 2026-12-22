@@ -14,6 +14,7 @@ Project-specific instructions take precedence over these global instructions. If
 ## Change control
 
 - Do not commit or push unless the user explicitly asks you to.
+- Do not create a branch for documentation-only changes (README, MEMO, DOCS, etc.). Creating a branch is not required for those changes.
 - Before making any code change, explain what you will change and why, and get the user's approval first.
 - Exception: trivial changes (e.g., a typo, a single-line obvious fix, or a change confined to one function with no behavior impact on other code) need only a one- or two-line explanation before proceeding.
 
